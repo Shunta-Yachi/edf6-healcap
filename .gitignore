@@ -1,0 +1,24 @@
+# Build & distribution artifacts
+build/
+dist/
+
+# Compiled binaries & MSVC intermediates
+*.obj
+*.dll
+*.exe
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+
+# Runtime logs & release archives
+*.log
+*.zip
+
+# IDE / OS files
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
